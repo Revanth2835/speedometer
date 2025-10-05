@@ -1,0 +1,63 @@
+/* Write your CSS here */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.speed-main-container {
+  background-color: #07080c;
+  background-size: cover;
+  min-height: 100vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+.main-speedometer-heading {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 36px;
+}
+.image {
+  width: 200px;
+}
+.count-description {
+  color: #ffffff;
+  font-size: 25px;
+  font-family: 'Roboto';
+}
+.min-max-description {
+  color: #cbd5e1;
+  font-size: 20px;
+  font-family: 'Roboto';
+}
+.acc-button {
+  width: 120px;
+  height: 30px;
+  margin-right: 20px;
+  background-color: #0b69ff;
+  cursor: pointer;
+  border-radius: 5px;
+  outline: none;
+  border-width: 0;
+  color: #ffffff;
+}
+.brake-button {
+  width: 120px;
+  height: 30px;
+  background-color: transparent;
+  border-radius: 5px;
+  cursor: pointer;
+  border-color: #94a3b8;
+  color: #cbd5e1;
+  outline: none;
+}
+
+@media (min-width: 576px) {
+  .image {
+    width: 80%;
+  }
+}
